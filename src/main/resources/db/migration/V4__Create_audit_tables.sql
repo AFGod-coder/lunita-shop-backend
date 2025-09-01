@@ -16,6 +16,6 @@ CREATE TABLE audit_logs (
 
 -- Insertar logs de ejemplo
 INSERT INTO audit_logs (user_id, action, entity_type, entity_id, details, ip_address) VALUES
-                                                                                          (1, 'USER_LOGIN', 'User', 1, 'Inicio de sesión exitoso', '192.168.1.100'),
+                                                                                          (1, 'CUSTOMER_LOGIN', 'User', 1, 'Inicio de sesión exitoso', '192.168.1.100'),
                                                                                           (1, 'PRODUCT_CREATE', 'Product', 1, 'Producto creado: Camiseta Básica Negra', '192.168.1.100'),
                                                                                           (2, 'ORDER_CREATE', 'Order', 1, 'Orden creada con 2 items', '192.168.1.101');
